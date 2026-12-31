@@ -1,0 +1,42 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Raw 629 MB ZINC dump (not committed; subset processed_data/CCAB.smi is included) ---
+/dataset/
+
+# --- Model & data artifacts ---
+# NOTE: saved_model/*.keras (~11 MB each) and processed_data/CCAB.pkl (~8.2 MB)
+# are intentionally committed so the dashboard works out-of-the-box.
+# Only ignore the original repo's legacy H5 model path:
+saved_model/Orig/*.h5
+/processed_data/tokenized_data.pkl
+/processed_data/split_data/*.pkl
+
+# --- Runtime logs & scratch files ---
+*.log
+app.log
+nohup.out
+
+# --- Screenshots / scratch images at project root ---
+/image.png
+/image*.png
+/image*copy*.png
+
+# --- Verified benchmark outputs in run_results/ are intentionally committed ---
+# (Referenced directly by README.md plots and JSON summaries.)
+
+# --- Editor / OS junk ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

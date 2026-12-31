@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "episodes": 40,
+  "batch_size": 32,
+  "total_rollouts": 1280,
+  "learning_rate": 0.00015,
+  "kl_beta": 0.05,
+  "baseline_alpha": 0.85,
+  "reward_weights": {
+    "validity": 3.0,
+    "novelty": 1.0,
+    "qed": 6.0,
+    "fragment_CN": 1.0
+  },
+  "training_seconds": 789.86,
+  "first_quarter": {
+    "episodes": "1-10",
+    "mean_reward": 6.383,
+    "validity_pct": 70.31,
+    "mean_valid_qed": 0.7431,
+    "cn_rate_pct": 63.04
+  },
+  "last_quarter": {
+    "episodes": "31-40",
+    "mean_reward": 8.215,
+    "validity_pct": 90.0,
+    "mean_valid_qed": 0.7581,
+    "cn_rate_pct": 58.41
+  }
+}

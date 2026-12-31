@@ -1,0 +1,18 @@
+{
+  "source_file": "processed_data/CCAB.smi",
+  "raw_lines": 68802,
+  "invalid_removed": 0,
+  "duplicates_removed": 14,
+  "unique_canonical_smiles": 68788,
+  "vocab_size": 56,
+  "real_tokens": 54,
+  "min_token_length": 14,
+  "mean_token_length": 32.47,
+  "max_token_length": 48,
+  "round_trip_mismatches": 0,
+  "split_seed": 42,
+  "train_fraction": 0.7,
+  "train_size": 48151,
+  "test_size": 20637,
+  "train_test_overlap": 0
+}

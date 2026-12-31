@@ -1,0 +1,66 @@
+{
+  "architecture": "Embedding(56, 128) -> LSTM(256) -> LSTM(256) -> Dense(56, softmax)",
+  "param_count": 941112,
+  "vocab_size": 56,
+  "max_smiles_length": 48,
+  "train_samples": 48151,
+  "test_samples": 20637,
+  "epochs_configured": 6,
+  "epochs_completed": 6,
+  "batch_size": 256,
+  "learning_rate": 0.002,
+  "seed": 42,
+  "training_seconds": 975.89,
+  "history": {
+    "accuracy": [
+      0.6431,
+      0.78187,
+      0.81074,
+      0.82446,
+      0.83288,
+      0.83915
+    ],
+    "loss": [
+      1.16357,
+      0.64979,
+      0.54865,
+      0.50323,
+      0.47596,
+      0.45604
+    ],
+    "val_accuracy": [
+      0.75661,
+      0.7991,
+      0.81751,
+      0.82828,
+      0.83284,
+      0.83809
+    ],
+    "val_loss": [
+      0.74491,
+      0.58393,
+      0.52589,
+      0.49246,
+      0.47556,
+      0.45997
+    ],
+    "learning_rate": [
+      0.002,
+      0.002,
+      0.002,
+      0.002,
+      0.002,
+      0.002
+    ]
+  },
+  "test_metrics": {
+    "total_tokens": 969939,
+    "pad_tokens": 320252,
+    "nonpad_tokens": 649687,
+    "pad_fraction": 0.3302,
+    "overall_loss_incl_pad": 0.45997,
+    "overall_accuracy_incl_pad": 0.83809,
+    "nonpad_loss": 0.68222,
+    "nonpad_accuracy": 0.75959
+  }
+}

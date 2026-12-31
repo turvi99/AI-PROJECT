@@ -1,0 +1,79 @@
+{
+  "eval_config": {
+    "n_samples": 1000,
+    "temperature": 1.0,
+    "top_p": 0.9,
+    "start_token": "C",
+    "seed": 42,
+    "reference_train_size": 48151
+  },
+  "train_reference_sample_1000": {
+    "mean_qed": 0.7775,
+    "median_qed": 0.8007,
+    "mean_mw": 277.98
+  },
+  "models": {
+    "base": {
+      "total": 1000,
+      "valid": 801,
+      "validity_pct": 80.1,
+      "unique_valid": 801,
+      "uniqueness_pct": 100.0,
+      "novel_valid": 786,
+      "novelty_of_valid_pct": 98.13,
+      "novelty_of_total_pct": 78.6,
+      "diversity": 0.8452,
+      "avg_qed_valid": 0.7523,
+      "std_qed_valid": 0.0985,
+      "median_qed_valid": 0.7704,
+      "avg_qed_invalid_as_zero": 0.6026,
+      "mean_mw": 280.61,
+      "mean_char_len": 39.44,
+      "frag_substr_CN_pct": 71.29,
+      "frag_substr_C(=O)O_pct": 11.99,
+      "frag_substr_CC_pct": 89.01,
+      "smarts_pct": {
+        "CN_bond": 99.38,
+        "carboxyl": 9.24,
+        "ester_or_acid": 21.1,
+        "aromatic_ring": 53.18
+      },
+      "generation_seconds": 142.68,
+      "temperature": 1.0,
+      "top_p": 0.9,
+      "start_token": "C",
+      "seed": 42
+    },
+    "rl": {
+      "total": 1000,
+      "valid": 971,
+      "validity_pct": 97.1,
+      "unique_valid": 928,
+      "uniqueness_pct": 95.57,
+      "novel_valid": 966,
+      "novelty_of_valid_pct": 99.49,
+      "novelty_of_total_pct": 96.6,
+      "diversity": 0.775,
+      "avg_qed_valid": 0.7672,
+      "std_qed_valid": 0.0896,
+      "median_qed_valid": 0.7849,
+      "avg_qed_invalid_as_zero": 0.745,
+      "mean_mw": 245.0,
+      "mean_char_len": 28.77,
+      "frag_substr_CN_pct": 67.56,
+      "frag_substr_C(=O)O_pct": 6.49,
+      "frag_substr_CC_pct": 89.29,
+      "smarts_pct": {
+        "CN_bond": 99.18,
+        "carboxyl": 4.63,
+        "ester_or_acid": 12.36,
+        "aromatic_ring": 83.93
+      },
+      "generation_seconds": 117.23,
+      "temperature": 1.0,
+      "top_p": 0.9,
+      "start_token": "C",
+      "seed": 42
+    }
+  }
+}
