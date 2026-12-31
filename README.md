@@ -197,16 +197,3 @@ python app.py
 - RDKit Cheminformatics Toolkit: https://www.rdkit.org/
 
 ---
-
-## Attribution & License
-
-- **Upstream Repository:** This project builds on and audits the public MORLD codebase from [seriouslegend2/Denovo-Chemical-Molecule-Generation-with-LSTM-RL](https://github.com/seriouslegend2/Denovo-Chemical-Molecule-Generation-with-LSTM-RL). Original documentation (`Documentation.pdf`) credits **Edara Sri Sai Kaushal, Perisetty Satya Amrutha Raja, Are Ram Gopal Reddy, and Nilesh Ganja** (Indian Institute of Information Technology, Sri City).
-- **Retained from upstream:** `Documentation.pdf`, `LICENSE`, `results/` (archived legacy outputs kept for audit), `codes/` (legacy research scripts, with the sign bug fixed in `codes/RLfinetune.py`), `processed_data/CCAB.smi`, `templates/index.html`, `comparision.py`, `plot.py`, `start.sh`, and `requirements.txt`.
-- **Added / modified in this repository:**
-  - `prepare_data.py` — lossless 56-token SMILES regex, canonicalization, deduplication, and leak-free 70/30 split (`processed_data/CCAB.pkl`).
-  - `run_train.py` — updated training pipeline with epoch checkpointing and masked non-padding test accuracy/loss reporting.
-  - `run_rl.py` — batched REINFORCE policy-gradient fine-tuning with moving-average baseline, gradient clipping, canonical training-set novelty check, and exact full-distribution KL update (added after the saved run, as noted above).
-  - `evaluate_models.py`, `run_test.py`, `run_test_base.py` — unified, seeded `n=1,000` Base-vs-RL evaluation with BulkTanimoto diversity, SMARTS checks, and comparison plots.
-  - `app.py` — canonical novelty check against `train_smiles` and faster direct model inference.
-  - Re-trained `saved_model/lstm_generator.keras` & `saved_model/lstm_finetuned_rl.keras`, generated `run_results/`, updated `.gitignore`, and rewrote `README.md` with verified metrics and audit findings.
-- **License:** Distributed under the original **Mozilla Public License 2.0 (MPL-2.0)** — see [LICENSE](LICENSE). All copyright and license notices from the upstream project are preserved.
